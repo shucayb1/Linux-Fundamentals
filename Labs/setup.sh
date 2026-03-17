@@ -1,0 +1,11 @@
+#!/bin/bash
+echo "Linux Intro Lab ready."
+echo "Slides-aligned files are now available."
+echo "Try:"
+echo "  ls"
+echo "  ls folder4"
+echo "  cd folder4"
+echo "  pwd"
+echo "  cat note.txt"
+echo "  find -name passwords.txt"
+echo "  grep "john" ../access.log"
